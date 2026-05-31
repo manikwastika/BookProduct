@@ -2,7 +2,7 @@
     <div class="w-full shadow-sm bg-white">
         <div class="lg:max-w-[80%] max-w-[90%] mx-auto py-3.5">
             <div class="flex items-center justify-between">
-                <div>
+                <a href="/">
                     <svg width="220" height="30" viewBox="0 0 233 40" xmlns="http://www.w3.org/2000/svg"
                         fill="none">
                         <g id="logomark">
@@ -20,7 +20,7 @@
                             </path>
                         </g>
                     </svg>
-                </div>
+                </a>
                 <div class="lg:flex items-center hidden">
                     <div class="me-8 space-x-4 text-sm font-montserat">
                         <x-nav-link href="/" :current="request()->is('/')"
